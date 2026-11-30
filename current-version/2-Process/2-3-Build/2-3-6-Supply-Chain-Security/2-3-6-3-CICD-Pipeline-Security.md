@@ -191,6 +191,7 @@ The same principles apply beyond GitHub Actions: in GitLab CI use protected bran
 ### Open-source
 
 - [Allstar](https://github.com/ossf/allstar) - Enforces security policies across GitHub organizations (branch protection, binary artifacts, SECURITY.md, outside collaborators); alerts or opens issues on violations.
+- [ExecSurface](https://github.com/AETHERXGLOBAL/execsurface) - Compares observed command execution behavior against an accepted baseline in CI; Linux x86_64, native ptrace. Drift verdicts do not establish software safety or target-command success.
 - [OpenSSF Scorecard](https://github.com/ossf/scorecard) - Scores repositories on supply-chain security best practices across 20+ checks; integrates as a GitHub Actions workflow with badge support.
 - [pinact](https://github.com/suzuki-shunsuke/pinact) - Pins GitHub Actions and reusable workflows to commit SHAs (keeping the version as a comment) and can verify existing pins in CI.
 - [StepSecurity Harden-Runner](https://github.com/step-security/harden-runner) - Egress filtering and runtime security for GitHub Actions runners; monitors and optionally blocks unauthorized outbound connections.
