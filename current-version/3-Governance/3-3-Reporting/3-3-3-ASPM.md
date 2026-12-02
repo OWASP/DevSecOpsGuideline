@@ -191,6 +191,7 @@ ASPM is how mature programs move from "running scanners" to "managing risk."
 - [ArmorCode](https://www.armorcode.com/) — ASPM platform aggregating and prioritizing findings across 100+ security tools. AI-assisted triage, SLA tracking, and bi-directional Jira integration. Strong for large enterprises managing many product teams.
 - [Cycode](https://cycode.com/) — Complete ASPM across the software supply chain: source control, CI/CD, registries, and runtime. SBOM-anchored risk graph and code-to-production traceability.
 - [Legit Security](https://www.legitsecurity.com/) — ASPM and software factory security posture. Focuses on pipeline and developer security risk alongside application findings.
+- [Whitespots AppSec Portal](https://whitespots.io/) — Self-hosted ASPM that runs 30+ scanners and discovers assets on its own: repositories from GitHub, GitLab, Bitbucket and Azure DevOps, registry images, subdomains and hosts. Findings reach developers in pull requests, task trackers and IDE extensions.
 
 ---
 
