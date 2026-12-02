@@ -148,6 +148,7 @@ Remote SSH, tunnels, and port forwarding extend the attack surface. Require auth
 ### Commercial
 
 - [1Password](https://developer.1password.com/docs/ssh/) — Password manager with an SSH agent and commit-signing support, keeping keys out of plain files.
+- [depthfirst Dependency Firewall](https://depthfirst.com/dependency-firewall) — On-device protection that inspects packages before install and blocks malicious dependencies, including those pulled in by AI coding agents.
 - [GitHub Codespaces](https://github.com/features/codespaces) — Managed cloud development environments based on dev containers, with organization policy controls.
 - [GitGuardian ggshield](https://github.com/GitGuardian/ggshield) — CLI that scans for secrets on developer machines and in pre-commit hooks (free tier available).
 - [YubiKey](https://www.yubico.com/) — FIDO2 hardware security keys for MFA and hardware-backed SSH keys.

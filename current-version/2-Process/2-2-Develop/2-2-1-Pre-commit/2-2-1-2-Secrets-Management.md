@@ -182,6 +182,7 @@ Every secret should grant the minimum access needed, for the minimum time:
 - [AWS Secrets Manager](https://aws.amazon.com/secrets-manager/) — Managed secret storage with native rotation for RDS, Redshift, and custom Lambda rotators.
 - [Azure Key Vault](https://azure.microsoft.com/en-us/products/key-vault/) — Managed key and secret storage for Azure workloads.
 - [CyberArk Secrets Manager](https://www.cyberark.com/) — Enterprise secrets management for applications, containers, and CI/CD pipelines.
+- [depthfirst](https://depthfirst.com/) — Context-aware secrets and sensitive-data detection across code and full git history; validates whether discovered credentials are still live and scans pull requests in CI.
 - [Doppler](https://www.doppler.com/) — SecretOps platform that syncs secrets across environments and injects them at runtime. Good developer UX for teams without a dedicated Vault deployment.
 - [GCP Secret Manager](https://cloud.google.com/secret-manager) — Google Cloud's managed secret storage with IAM-based access control and audit logging.
 - [GitGuardian](https://www.gitguardian.com/) — Secrets detection across repos, CI, and developer machines (including the `ggshield` CLI), with incident workflow and remediation tracking. Free for individual developers and small teams.

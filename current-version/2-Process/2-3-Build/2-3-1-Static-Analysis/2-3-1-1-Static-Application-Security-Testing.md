@@ -165,6 +165,7 @@ This prevents each tool's dashboard from becoming a siloed, ignored alert queue.
 ### Commercial
 
 - [Checkmarx SAST](https://checkmarx.com/) — Enterprise SAST with deep dataflow analysis and broad language support; strong for regulated industries. Full taint analysis across the full application graph.
+- [depthfirst](https://depthfirst.com/) — AI-native code security platform that uses agents to reason about business logic, data flows, and cross-service interactions (for example authorization flaws, IDOR, and privilege escalation) rather than pattern matching. Scans pull requests and proposes ready-to-merge fixes.
 - [Fortify Static Code Analyzer](https://www.opentext.com/products/fortify-static-code-analyzer) — Long-established enterprise SAST with binary analysis; commonly required in government and defense contexts.
 - [Snyk Code](https://snyk.io/product/snyk-code/) — Developer-first SAST with real-time IDE feedback and AI-suggested fixes; fastest time-to-value for developer adoption. Strong on JavaScript/TypeScript and Python.
 - [Veracode Static Analysis](https://www.veracode.com/products/binary-static-analysis-sast) — SaaS SAST with binary scanning; no source-code access required, useful for third-party assessments and vendor security reviews.

@@ -120,6 +120,7 @@ Reviewers need to recognize vulnerabilities to catch them. Provide secure coding
 
 ### Commercial
 
+- [depthfirst](https://depthfirst.com/) — AI security review of every pull request, posting findings as PR comments with suggested fixes; focuses on logic and authorization flaws that pattern-based tools miss.
 - [GitHub Code Security (CodeQL)](https://github.com/security/advanced-security) — Code scanning with inline pull request annotations; CodeQL is free for public repositories.
 - [SonarQube Server / Cloud](https://www.sonarsource.com/products/sonarqube/) — Quality gates and security findings reported on pull requests.
 - [Snyk Code](https://snyk.io/product/snyk-code/) — SAST with pull request checks and IDE feedback.
