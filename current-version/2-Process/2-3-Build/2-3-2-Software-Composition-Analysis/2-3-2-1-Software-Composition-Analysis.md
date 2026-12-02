@@ -194,6 +194,7 @@ SCA is tightly linked to the [SBOM](../2-3-6-Supply-Chain-Security/2-3-6-1-SBOM.
 
 ### Commercial
 
+- [depthfirst](https://depthfirst.com/) — Supply-chain scanning that traces transitive dependencies to the functions the application actually calls, prioritizing reachable and exploitable vulnerabilities and flagging malicious packages, with PR-level dependency analysis and upgrade guidance.
 - [Endor Labs](https://www.endorlabs.com/) — SCA with call-graph reachability; dramatically reduces noise by confirming which vulnerable functions are actually reached. Best for large Java/JavaScript organizations with high false-positive fatigue.
 - [Mend (formerly WhiteSource)](https://www.mend.io/) — Comprehensive open-source dependency and license risk management with broad language support. Strong license compliance workflow for legal teams.
 - [npmscan](https://npmscan.com/) — Free web lookup for npm packages and `package.json` files: known vulnerabilities (OSV, GitHub Advisories) plus supply-chain signals such as install scripts, maintainer changes and publish provenance. Best for a quick check of an npm dependency before adding or upgrading it; npm only, no account needed.
