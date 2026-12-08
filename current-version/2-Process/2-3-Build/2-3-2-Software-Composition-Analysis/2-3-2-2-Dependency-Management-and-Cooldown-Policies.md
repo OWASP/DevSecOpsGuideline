@@ -164,6 +164,7 @@ Install-time lifecycle hooks (`preinstall`, `postinstall`, `setup.py`, build scr
 
 ### Commercial
 
+- [depthfirst Dependency Firewall](https://depthfirst.com/dependency-firewall) — Inspects npm, PyPI, crates.io, and Go packages at install time, upstream of an artifact repository or on developer endpoints, to block malware; supports minimum package-age and license policies.
 - [JFrog Artifactory](https://jfrog.com/artifactory/) — Universal repository manager with remote-repository proxying and curation policies.
 - [Socket](https://socket.dev/) — Detects malicious and risky package behavior, including install scripts and obfuscation.
 - [Sonatype Nexus Repository](https://www.sonatype.com/products/sonatype-nexus-repository) — Repository manager and proxy; pairs with Nexus Firewall to block malicious components.

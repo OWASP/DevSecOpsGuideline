@@ -246,6 +246,7 @@ DAST belongs in the Test stage against a running build, and can also run continu
 ### Commercial
 
 - [Burp Suite DAST](https://portswigger.net/burp/dast) — PortSwigger's enterprise DAST built on the Burp scanning engine; scheduled and CI-driven scans with authenticated crawling of modern single-page applications.
+- [depthfirst](https://depthfirst.com/) — Agentic pentesting that authenticates, navigates UIs and APIs, and chains requests in white-, grey-, or black-box mode to confirm which findings are exploitable at runtime, then re-tests after fixes merge.
 - [Escape](https://escape.tech/) — DAST focused on APIs and modern web applications; strong GraphQL support and CI-native; best for API-first applications and teams prioritizing developer experience.
 - [Invicti (Acunetix/Netsparker)](https://www.invicti.com/) — Automated DAST with proof-based scanning that reduces false positives by confirming exploitability; good for web apps and APIs at scale with compliance reporting.
 - [Rapid7 InsightAppSec](https://www.rapid7.com/products/insightappsec/) — Cloud-based DAST with an attack replay feature and integration with the broader Rapid7 platform; best when you already use Rapid7 for vulnerability management.
