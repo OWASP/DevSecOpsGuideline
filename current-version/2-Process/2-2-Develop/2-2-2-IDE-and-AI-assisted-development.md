@@ -73,7 +73,7 @@ Coding agents (IDE agent modes and terminal agents such as GitHub Copilot agent 
 - **Excessive agency** — auto-approve or "skip permissions" modes remove the human checkpoint for commands, network access, and file writes outside the project.
 - **Credential exposure** — long-lived tokens in the agent's environment, shell history, or `.env` files can be read and sent out by an injected instruction.
 
-**Mitigation:** apply least agency. Keep command, network, and out-of-workspace write approvals on by default; run agents in a sandbox, dev container, or disposable VM with no production credentials; give them scoped, short-lived tokens; allowlist and version-pin MCP servers after reviewing them, and prefer servers you host; treat agent instruction files like code (CODEOWNERS and review, scan for hidden Unicode); and log agent actions for audit. See the [OWASP Top 10 for Agentic Applications](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/).
+**Mitigation:** apply least agency. Keep command, network, and out-of-workspace write approvals on by default; run agents in a sandbox, dev container, or disposable VM with no production credentials; give them scoped, short-lived tokens; allowlist and version-pin MCP servers after reviewing them, and prefer servers you host; treat agent instruction files like code (CODEOWNERS and review, scan for hidden Unicode); check each action at the agent's pre-execution hook, from a policy that runs outside the agent and fails closed (see [Pre-execution checks on every action](2-2-5-AI-Agent-and-MCP-Security.md#pre-execution-checks-on-every-action)); and log agent actions for audit. See the [OWASP Top 10 for Agentic Applications](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/).
 
 ### Unreviewed volume
 
@@ -89,7 +89,7 @@ AI dramatically increases output volume. If review practices don't scale accordi
 | Hallucinated dependencies | Verify every new dependency before installing; use SCA in CI to catch package-level risks |
 | Context leakage | Enforce AI usage policy; use enterprise/self-hosted models for sensitive work |
 | Prompt injection | Treat AI suggestions on security-sensitive paths as requiring elevated review |
-| Agentic tools and MCP servers | Sandbox agents, keep approval prompts on, allowlist and pin MCP servers, use scoped short-lived credentials, review agent instruction files like code |
+| Agentic tools and MCP servers | Sandbox agents, keep approval prompts on, check each action at the pre-execution hook (fail closed), allowlist and pin MCP servers, use scoped short-lived credentials, review agent instruction files like code |
 | Unreviewed volume | CODEOWNERS + required review for high-risk paths; AI-generated-code label for tracking |
 
 ### AI usage policy essentials
