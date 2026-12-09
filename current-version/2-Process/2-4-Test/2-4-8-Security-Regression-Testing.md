@@ -130,6 +130,7 @@ A test protects the place where the bug was found. To catch the same mistake els
 
 ### Commercial
 
+- [EyalSec es-python](https://eyalsec.com/) - Runs an existing pytest suite unchanged (`es-python -m pytest`) and reports each test that drives untrusted data into a SQL query, shell command, deserializer or file path, so CI can fail when a fixed injection returns.
 - [GitHub CodeQL](https://codeql.github.com/) - Query language for variant analysis; write a query from a fixed bug and run it across one or many repositories. Free for public repositories, part of GitHub Advanced Security for private ones.
 
 ---
