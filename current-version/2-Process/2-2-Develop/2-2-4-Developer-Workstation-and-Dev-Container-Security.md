@@ -66,7 +66,8 @@ Installing a dependency can execute arbitrary code on the developer machine thro
 ignore-scripts=true
 ```
 
-- Disable or allowlist install scripts and enable only for the few packages that need them (for example, native-module builds); recent versions of pnpm restrict dependency build scripts by default, and npm supports `ignore-scripts`. Check your package manager's current documentation for the supported allowlist setting.
+- Disable or allowlist install scripts and enable only for the few packages that need them (for example, native-module builds); recent versions of pnpm restrict dependency build scripts by default, and npm supports [`ignore-scripts`](https://docs.npmjs.com/cli/v12/using-npm/config/#ignore-scripts). Check your package manager's current documentation for the supported allowlist setting.
+- Review dependencies before running their command-line tools or importing them into an application. Both actions can execute package code even after an install that skipped lifecycle scripts.
 - Enforce a minimum release age ("cooldown") before adopting new versions, where supported (npm `min-release-age`, available from npm 11.10; pnpm `minimumReleaseAge`). Note that the two use different units, and that age gates only help against compromises that are detected quickly.
 - Commit lockfiles, install with `npm ci` or the equivalent frozen-lockfile mode, and route installs through an internal registry proxy.
 - Verify new dependencies exist and are the intended package, especially when copied from AI-generated snippets.
