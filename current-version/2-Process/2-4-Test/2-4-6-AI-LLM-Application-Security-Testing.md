@@ -115,6 +115,7 @@ Check the current tool documentation for exact flags, as these CLIs change quick
 
 ### Commercial
 
+- [EyalSec es-python](https://eyalsec.com/) — IAST and RASP for LLM applications and agents written in Python; runs the application unchanged during an eval or red-team run, treats model output as untrusted data, and reports or blocks it when it reaches a shell command, `eval`, a SQL query, a file path or an outbound request.
 - [HiddenLayer](https://hiddenlayer.com/) — AI security platform covering model scanning, runtime detection, and automated red teaming.
 - [Lakera](https://www.lakera.ai/) — Runtime guardrails and red-teaming for LLM applications and agents (now part of Check Point).
 - [Mindgard](https://mindgard.ai/) — Automated AI red teaming and continuous security testing.
