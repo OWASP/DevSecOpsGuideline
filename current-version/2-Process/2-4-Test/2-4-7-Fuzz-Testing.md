@@ -136,6 +136,7 @@ ClusterFuzzLite reads its build steps from a `.clusterfuzzlite/` directory (a `p
 ### Commercial
 
 - [CI Fuzz](https://www.code-intelligence.com/) - Code Intelligence's platform built on Jazzer and libFuzzer, with IDE and CI integration and fuzzing for Java, C/C++, and JavaScript.
+- [EyalSec es-python](https://eyalsec.com/) - IAST for Python that works as the bug detector in a fuzz run: runs a Hypothesis or Schemathesis suite under pytest unchanged and reports each generated input that reaches a SQL query, shell command, deserializer or file path, so the run finds injection flaws as well as crashes.
 - [Mayhem](https://www.mayhem.security/) - Fuzzing platform for code, binaries, and APIs, with automatic triage and CI integration.
 
 ---
