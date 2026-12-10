@@ -144,6 +144,7 @@ deny[msg] {
 - [Cedar](https://www.cedarpolicy.com/) — Policy language and engine for fine-grained authorization decisions, usable to authorize tool calls.
 - [Context Firewall (ctxfw)](https://github.com/heuristicolab/ctxfw) — Open-source local `stdio` MCP server and proxy that scans tool outputs and instruction files for indirect prompt injection and hidden Unicode characters, enforces path/command allowlists, and logs tool calls to a tamper-evident SHA-256 SQLite ledger.
 - [Docker MCP Gateway](https://github.com/docker/mcp-gateway) — Runs and mediates MCP servers in containers with centralized configuration.
+- [eyalsec-guard](https://github.com/EyalSec/eyalsec-guard) — Python audit-hook guard that reports or blocks shell commands, `eval`/`exec` of strings, pickle loads and outbound connections made by a Python agent or MCP server process (MIT).
 - [Open Policy Agent](https://www.openpolicyagent.org/) — General-purpose policy engine for expressing agent and MCP rules as code.
 - [promptfoo](https://github.com/promptfoo/promptfoo) — Testing and red-teaming framework for LLM applications and agents, including prompt injection scenarios.
 - [Sandbox Runtime (Anthropic)](https://github.com/anthropic-experimental/sandbox-runtime) — Experimental OS-level filesystem and network sandbox for arbitrary processes, including MCP servers.
@@ -153,6 +154,7 @@ deny[msg] {
 - [Claude Code sandboxing and permissions](https://code.claude.com/docs/en/sandboxing) — OS-enforced sandbox for shell commands with filesystem and network controls, plus permission rules.
 - [Codex agent approvals and security](https://developers.openai.com/codex/agent-approvals-security) — Sandbox modes and approval policies for the Codex agent, with admin-enforced requirements.
 - [Cursor agent sandboxing](https://cursor.com/blog/agent-sandboxing) — Sandboxed terminal execution with network and filesystem controls.
+- [EyalSec es-python](https://eyalsec.com/) — Python runtime for agents and MCP servers written in Python; treats model output and tool input as untrusted data and reports or blocks it when it reaches a shell command, `eval`, a SQL query, a file path or an outbound request.
 - [GitHub Copilot cloud agent firewall](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/customize-the-agent-firewall) — Configurable network allowlist for the hosted coding agent.
 
 ---

@@ -115,6 +115,7 @@ IAST agents and RASP agents are often the same technology in different modes; se
 - [BunkerWeb](https://github.com/bunkerity/bunkerweb) — NGINX-based open-source WAF with ModSecurity and CRS integration (AGPL-3.0).
 - [Coraza](https://coraza.io/) — OWASP Go WAF engine compatible with SecLang and the Core Rule Set; embeds in proxies and runs as a library.
 - [CrowdSec](http://github.com/crowdsecurity/crowdsec): open-source security engine whose AppSec component is a WAF running ModSecurity/CRS v4-compatible rules and free virtual patches, plugged into Nginx, Traefik, HAProxy, Envoy and other proxies (MIT).
+- [eyalsec-guard](https://github.com/EyalSec/eyalsec-guard) — In-process guard for Python built on audit hooks (PEP 578); reports or blocks shell commands, `eval`/`exec` of strings, pickle loads and outbound connections, with the line of code that made the call (MIT).
 - [ModSecurity](https://github.com/owasp-modsecurity/ModSecurity) — The long-standing open-source WAF engine, now maintained under OWASP, with v2 (Apache) and v3 (NGINX and others) lines.
 - [NAXSI](https://github.com/wargio/naxsi) — Allow-list-style NGINX WAF module with low rule maintenance (GPL-3.0); the original nbs-system repository was archived and this fork continues it.
 - [OWASP Core Rule Set](https://github.com/coreruleset/coreruleset) — Generic attack-detection rules for ModSecurity-compatible engines.
@@ -126,7 +127,7 @@ IAST agents and RASP agents are often the same technology in different modes; se
 - [AWS WAF](https://aws.amazon.com/waf/) — Managed WAF for CloudFront, ALB, and API Gateway with managed rule groups and bot control.
 - [Cloudflare WAF](https://www.cloudflare.com/application-services/products/waf/) — Edge WAF with managed rules, API Shield, and bot management.
 - [Contrast Protect](https://www.contrastsecurity.com/) — Agent-based RASP built on the same instrumentation as Contrast's IAST.
-- [EyalSec es-python](https://eyalsec.com/) — RASP for Python services on Linux; checks each SQL query, shell command, deserialization and file path as the program performs it, and in Report and Raise mode gives the program an error at that line so the attack fails instead of only being logged.
+- [EyalSec es-python](https://eyalsec.com/) — RASP for Python web applications and services (Django, Flask, FastAPI, Celery workers) on Linux and Windows, with no agent code or middleware in the application; checks each SQL query, shell command, deserialization and file path as the program performs it, and in Report and Raise mode gives the program an error at that line so the attack fails instead of only being logged.
 - [F5 Distributed Cloud WAAP](https://www.f5.com/cloud/products/web-app-and-api-protection) — WAAP across multi-cloud and edge, including bot and API protection.
 - [Imperva](https://www.imperva.com/) — WAF, API security, bot management, and RASP.
 
