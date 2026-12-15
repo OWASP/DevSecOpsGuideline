@@ -126,6 +126,7 @@ Reward levels vary significantly by industry and organization. Financial service
 
 ### Commercial
 
+- [Bugbop](https://bugbop.com/) — Self-service bug bounty and VDP platform for startups and small to mid-size software companies; AI scope, severity and duplicate checks; public pay-as-you-go pricing, with free private programs that pay no cash bounties.
 - [Bugcrowd](https://www.bugcrowd.com/) — Crowdsourced bug bounty and VDP platform; managed triage services available; strong researcher community across web, mobile, and IoT.
 - [CVD Portal](https://cvdportal.com/) — European coordinated vulnerability disclosure and CRA compliance platform; structured intake, single point of contact, and Article 14 authority reporting.
 - [HackerOne](https://www.hackerone.com/) — Vulnerability disclosure and bug bounty platform; largest researcher community; strong tooling for program management, SLA tracking, and integrations with Jira and Slack.
