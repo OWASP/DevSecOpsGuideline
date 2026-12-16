@@ -141,6 +141,7 @@ deny[msg] {
 
 ### Open-source
 
+- [airgap](https://github.com/dhruvil-codes/airgap) — Open-source Rust MCP server (MIT/Apache-2.0) that runs AI coding agent installs, builds, and tests in disposable Linux microVMs (GMI Cloud AgentBox or E2B), with pre-execution prompt-injection scanning, dependency manifest auditing, local secret redaction, and canary honeytokens.
 - [Cedar](https://www.cedarpolicy.com/) — Policy language and engine for fine-grained authorization decisions, usable to authorize tool calls.
 - [Context Firewall (ctxfw)](https://github.com/heuristicolab/ctxfw) — Open-source local `stdio` MCP server and proxy that scans tool outputs and instruction files for indirect prompt injection and hidden Unicode characters, enforces path/command allowlists, and logs tool calls to a tamper-evident SHA-256 SQLite ledger.
 - [Docker MCP Gateway](https://github.com/docker/mcp-gateway) — Runs and mediates MCP servers in containers with centralized configuration.
