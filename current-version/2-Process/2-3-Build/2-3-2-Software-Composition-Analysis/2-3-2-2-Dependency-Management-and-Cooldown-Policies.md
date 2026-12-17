@@ -164,6 +164,7 @@ Install-time lifecycle hooks (`preinstall`, `postinstall`, `setup.py`, build scr
 
 ### Commercial
 
+- [Depot Packages](https://depot.dev/docs/packages/overview) — Managed private registry and caching proxy with minimum-release-age, block and allow policies, and dependency confusion protection.
 - [JFrog Artifactory](https://jfrog.com/artifactory/) — Universal repository manager with remote-repository proxying and curation policies.
 - [Socket](https://socket.dev/) — Detects malicious and risky package behavior, including install scripts and obfuscation.
 - [Sonatype Nexus Repository](https://www.sonatype.com/products/sonatype-nexus-repository) — Repository manager and proxy; pairs with Nexus Firewall to block malicious components.
