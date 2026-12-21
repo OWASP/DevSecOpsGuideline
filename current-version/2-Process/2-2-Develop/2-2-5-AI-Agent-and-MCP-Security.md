@@ -141,6 +141,7 @@ deny[msg] {
 
 ### Open-source
 
+- [Brig (NOFire AI)](https://github.com/brig-sh/brig) — Open-source microVM sandbox (Apache-2.0) for any coding agent or harness, on Apple silicon Macs and Linux. It ships profiles for Claude Code, Codex, Cursor, Gemini CLI, opencode and herdr, and runs any Linux CLI agent from an OCI image. The agent gets a separate kernel and one project folder, with no access to the host keychain or SSH agent. Supports deny-by-default egress policies and a host-side credential broker.
 - [Cedar](https://www.cedarpolicy.com/) — Policy language and engine for fine-grained authorization decisions, usable to authorize tool calls.
 - [Context Firewall (ctxfw)](https://github.com/heuristicolab/ctxfw) — Open-source local `stdio` MCP server and proxy that scans tool outputs and instruction files for indirect prompt injection and hidden Unicode characters, enforces path/command allowlists, and logs tool calls to a tamper-evident SHA-256 SQLite ledger.
 - [Docker MCP Gateway](https://github.com/docker/mcp-gateway) — Runs and mediates MCP servers in containers with centralized configuration.
