@@ -122,6 +122,7 @@ Testing catches issues before release; runtime protection catches exploitation i
 ### Open-source
 
 - [Akto](https://github.com/akto-api-security/akto) — API discovery from network traffic and security testing; good for finding shadow APIs in staging environments.
+- [Chaos Kitten](https://github.com/Last-Neuron/chaos-kitten) — Security scanner for running REST and GraphQL APIs, driven by an OpenAPI spec or GraphQL schema; with two test users, checks whether one can read the other's objects (BOLA); CLI and GitHub Action with SARIF output.
 - [RESTler](https://github.com/microsoft/restler-fuzzer) — Stateful REST API fuzzer from Microsoft Research; generates and executes sequences of API calls to find logic and resource-management flaws.
 - [Schemathesis](https://github.com/schemathesis/schemathesis) — Property-based API testing from OpenAPI/GraphQL spec; excellent for finding schema-validation bypass and server crashes.
 - [ZAP](https://www.zaproxy.org/) — Formerly OWASP ZAP; supports API scanning from OpenAPI/SOAP/GraphQL definitions via `zap-api-scan.py`; strong CI integration.
