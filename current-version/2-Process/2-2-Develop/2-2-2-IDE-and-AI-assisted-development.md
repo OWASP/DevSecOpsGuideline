@@ -135,6 +135,7 @@ The arms-race framing — AI accelerates attacks, so defenders must use AI too �
 
 ### Open-source
 
+- [CybeDefend](https://github.com/CybeDefend/cybedefend) — Open source skill for AI coding agents, under AGPL-3.0. One command in the agent runs open source scanners on code, dependencies, secrets, infrastructure as code, CI/CD and containers. The agent then looks for business logic and access control flaws and writes a test that exploits each one it reports.
 - [Semgrep IDE extensions](https://semgrep.dev/docs/extensions/overview) — VS Code and JetBrains plugins for real-time static analysis. Highlights security findings inline with fix suggestions. Backed by the Semgrep rule registry.
 - [SonarQube for IDE](https://www.sonarsource.com/products/sonarlint/) — Free real-time code quality and security analysis in VS Code, JetBrains IDEs, Visual Studio, and Eclipse (formerly SonarLint). Optionally syncs rule configuration with SonarQube Server/Cloud for team consistency.
 - [Trivy VS Code extension](https://github.com/aquasecurity/trivy-vscode-extension) — Vulnerability and misconfiguration scanning for dependencies and IaC files directly within the editor. Pin the extension and any Trivy binary or GitHub Action you use to a verified version (see the 2026 Trivy supply-chain compromise).
