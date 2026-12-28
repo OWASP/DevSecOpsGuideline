@@ -120,9 +120,11 @@ Prioritization has no value if the work is not done.
 
 ### Commercial
 
+- [Breach House](https://breach.house/) — Search engine and API for ransomware leak-site posts and data breaches; shows whether an organization or one of its suppliers has been named.
 - [Censys](https://censys.com/) — Internet-scale asset discovery and external attack surface management.
 - [Cortex Xpanse](https://www.paloaltonetworks.com/cortex/cortex-xpanse) — External attack surface discovery and management.
 - [CrowdStrike Falcon Exposure Management](https://www.crowdstrike.com/en-us/platform/exposure-management/) — Exposure and attack-surface management integrated with an endpoint platform.
+- [HaveIBeenRansom](https://haveibeenransom.com/) — Search engine and API that checks whether an email address or domain appears in ransomware leaks, data breaches, or stealer logs.
 - [Pentera](https://pentera.io/) — Automated security validation that safely exploits findings to demonstrate real attack paths.
 - [Rapid7 Exposure Command](https://www.rapid7.com/products/command/exposure-management/) — Exposure management combining attack-surface, vulnerability, and cloud findings.
 - [Tenable One](https://www.tenable.com/products/tenable-one) — Exposure management platform spanning vulnerability, cloud, and identity data.
