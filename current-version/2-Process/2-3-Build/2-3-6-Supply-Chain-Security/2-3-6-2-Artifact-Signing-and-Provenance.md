@@ -139,6 +139,12 @@ slsa-verifier verify-image myregistry/myimage@sha256:<digest> \
 
 - **Use policy engines** to require a minimum SLSA level for production workloads. Kyverno and the Sigstore policy-controller can enforce this at the Kubernetes admission layer.
 
+### Checking a release archive in an installer
+
+An older release can still have a valid signature. Choose the version and publisher's public key independently of the download server. Before extraction, check the signature and confirm that the signed data matches the expected release.
+
+If the publisher signs a checksum file, check its signature first. Look for the expected version in the signed data, such as the signed list name or the archive's entry. Find the exact filename in the list and compare its digest with the archive's digest. Stop the installation if any check fails.
+
 ## Package-registry provenance and trusted publishing
 
 For libraries you publish, prefer registry-native attestations over hand-managed keys or tokens: npm provenance (`npm publish --provenance`), PyPI trusted publishing with attestations, and Maven Central/RubyGems/crates.io trusted publishing all use CI OIDC identity instead of long-lived publish tokens, and let consumers verify which repository and workflow produced a release.
@@ -179,6 +185,7 @@ For libraries you publish, prefer registry-native attestations over hand-managed
 - [in-toto](https://in-toto.io/) - Framework for cryptographically verifiable supply-chain attestations linking every step from source to artifact; the attestation format used by SLSA.
 - [Kyverno](https://kyverno.io/) - Kubernetes policy engine that verifies image signatures and attestations at admission; declarative YAML-based policies.
 - [Notary Project (notation)](https://notaryproject.dev/) - CNCF signing and verification standard for OCI artifacts using X.509 certificates; suited to organizations that need to anchor trust in their own PKI or a managed key service.
+- [paste-quantum](https://github.com/xmpuspus/paste-quantum) - Checks Minisign 2 signatures in shell installers without a separate Minisign installation.
 - [Sigstore policy-controller](https://github.com/sigstore/policy-controller) - Admission controller that enforces signature and attestation policies across a Kubernetes cluster.
 - [SLSA GitHub Generator](https://github.com/slsa-framework/slsa-github-generator) - Generates SLSA Build Level 3 provenance for GitHub Actions builds using a trusted, isolated signing workflow.
 - [slsa-verifier](https://github.com/slsa-framework/slsa-verifier) - Verifies SLSA provenance for artifacts and images, checking the builder identity and the source repository and tag.
